@@ -1,6 +1,6 @@
 # AcadeMate
 
-[فتح الموقع](https://academate-system-yemen.web.app/) · [إصدارات أندرويد المنشورة](https://github.com/EngKhawaja/AcadeMate-Releases/releases)
+[تحميل أندرويد 2.2.12 مباشرةً](https://github.com/EngKhawaja/AcadeMate-Releases/releases/download/v2.2.12/AcadeMate-V2.2.12.apk) · [فتح الموقع](https://academate-system-yemen.web.app/) · [إصدارات أندرويد المنشورة](https://github.com/EngKhawaja/AcadeMate-Releases/releases)
 
 ## جديد إصدار 2.2.12 للويب وأندرويد
 
@@ -14,7 +14,7 @@
 
 **على الويب**، اضغط **تحديث الآن** لتحميل النسخة الجديدة من الموقع.
 
-يبدأ تطبيق هذا الفحص من الإصدار 2.2.12. نسخة الويب متاحة الآن. لم يُنشر ملف أندرويد 2.2.12 في صفحة الإصدارات بعد.
+يبدأ تطبيق هذا الفحص من الإصدار 2.2.12. الإصدار متاح الآن على الويب وأندرويد.
 
 ## تحسينات الحجز في 2.2.11
 
